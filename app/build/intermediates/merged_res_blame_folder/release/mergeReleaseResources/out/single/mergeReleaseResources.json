@@ -1,0 +1,6 @@
+[
+    {
+        "merged": "com.iamconanpeter.beatpulse.app-release-31:/drawable_pulse_ring.xml.flat",
+        "source": "com.iamconanpeter.beatpulse.app-main-32:/drawable/pulse_ring.xml"
+    }
+]

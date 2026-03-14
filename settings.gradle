@@ -1,0 +1,2 @@
+rootProject.name = 'BeatPulse'
+include ':app'

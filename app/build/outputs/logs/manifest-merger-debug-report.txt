@@ -1,0 +1,283 @@
+-- Merging decision tree log ---
+manifest
+ADDED from /home/openclaw/.openclaw/workspace/projects/beat-pulse/app/src/main/AndroidManifest.xml:2:1-20:12
+INJECTED from /home/openclaw/.openclaw/workspace/projects/beat-pulse/app/src/main/AndroidManifest.xml:2:1-20:12
+INJECTED from /home/openclaw/.openclaw/workspace/projects/beat-pulse/app/src/main/AndroidManifest.xml:2:1-20:12
+INJECTED from /home/openclaw/.openclaw/workspace/projects/beat-pulse/app/src/main/AndroidManifest.xml:2:1-20:12
+MERGED from [com.google.android.material:material:1.12.0] /home/openclaw/.gradle/caches/8.11.1/transforms/0b6f74667597191830fd76e239447e61/transformed/material-1.12.0/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.appcompat:appcompat-resources:1.7.0] /home/openclaw/.gradle/caches/8.11.1/transforms/d76c88dad22d5fa1f1e96aa7a594677d/transformed/jetified-appcompat-resources-1.7.0/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.constraintlayout:constraintlayout:2.0.1] /home/openclaw/.gradle/caches/8.11.1/transforms/3dc108ab605c05f23cf15742b94789e1/transformed/constraintlayout-2.0.1/AndroidManifest.xml:2:1-11:12
+MERGED from [androidx.appcompat:appcompat:1.7.0] /home/openclaw/.gradle/caches/8.11.1/transforms/bebd01c49bbb92ebbc61c14d47d485c5/transformed/appcompat-1.7.0/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.emoji2:emoji2-views-helper:1.3.0] /home/openclaw/.gradle/caches/8.11.1/transforms/6675c552f0cd850c5e020f115bdfc794/transformed/jetified-emoji2-views-helper-1.3.0/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.emoji2:emoji2:1.3.0] /home/openclaw/.gradle/caches/8.11.1/transforms/45509043f7e10e5b1e5e3fda59cbf751/transformed/jetified-emoji2-1.3.0/AndroidManifest.xml:17:1-35:12
+MERGED from [androidx.viewpager2:viewpager2:1.0.0] /home/openclaw/.gradle/caches/8.11.1/transforms/ec6ddfdcc90a511fe03c644216d86ceb/transformed/jetified-viewpager2-1.0.0/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.fragment:fragment:1.5.4] /home/openclaw/.gradle/caches/8.11.1/transforms/d3e0be0e817ea71de668b1550b6def3b/transformed/fragment-1.5.4/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.activity:activity:1.8.0] /home/openclaw/.gradle/caches/8.11.1/transforms/5c50035b1719b055dbf0a066056353eb/transformed/jetified-activity-1.8.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.drawerlayout:drawerlayout:1.1.1] /home/openclaw/.gradle/caches/8.11.1/transforms/c5d224f615fbe1483e7d050acaee7fdf/transformed/drawerlayout-1.1.1/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.coordinatorlayout:coordinatorlayout:1.1.0] /home/openclaw/.gradle/caches/8.11.1/transforms/a76dc45d791b3ce2c746e179243fbea9/transformed/coordinatorlayout-1.1.0/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.transition:transition:1.5.0] /home/openclaw/.gradle/caches/8.11.1/transforms/c22b16b529020a47558cf82ac6b8a03a/transformed/transition-1.5.0/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.dynamicanimation:dynamicanimation:1.0.0] /home/openclaw/.gradle/caches/8.11.1/transforms/d0655cf5b641ffea64f6318ce5e63692/transformed/dynamicanimation-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.vectordrawable:vectordrawable-animated:1.1.0] /home/openclaw/.gradle/caches/8.11.1/transforms/5c5208b5315158369b5ad5097a1e4e05/transformed/vectordrawable-animated-1.1.0/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.vectordrawable:vectordrawable:1.1.0] /home/openclaw/.gradle/caches/8.11.1/transforms/29500c3ca9ddac1240fd7375d6857c33/transformed/vectordrawable-1.1.0/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.legacy:legacy-support-core-utils:1.0.0] /home/openclaw/.gradle/caches/8.11.1/transforms/871d86e25f3a2c9292134298b16e9ea1/transformed/legacy-support-core-utils-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.loader:loader:1.0.0] /home/openclaw/.gradle/caches/8.11.1/transforms/eb8c72ba9f3cca2e4795c1749f2b09ad/transformed/loader-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.viewpager:viewpager:1.0.0] /home/openclaw/.gradle/caches/8.11.1/transforms/abea2532bb77048fc5220cc7fa174409/transformed/viewpager-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.recyclerview:recyclerview:1.1.0] /home/openclaw/.gradle/caches/8.11.1/transforms/bff308075f640354cea4cb99f7cfb3ef/transformed/recyclerview-1.1.0/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.customview:customview:1.1.0] /home/openclaw/.gradle/caches/8.11.1/transforms/a61eca284d18f799e484d2daa1f6b13e/transformed/customview-1.1.0/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.core:core:1.13.1] /home/openclaw/.gradle/caches/8.11.1/transforms/9c30f66167a747882c7f027cc0140dc8/transformed/core-1.13.1/AndroidManifest.xml:17:1-30:12
+MERGED from [androidx.savedstate:savedstate:1.2.1] /home/openclaw/.gradle/caches/8.11.1/transforms/a50c71fb0f468abf374b034d65fa0d00/transformed/jetified-savedstate-1.2.1/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-livedata:2.6.2] /home/openclaw/.gradle/caches/8.11.1/transforms/8b357cbe8c8548af6fc8e1b2515cc93f/transformed/lifecycle-livedata-2.6.2/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-viewmodel:2.6.2] /home/openclaw/.gradle/caches/8.11.1/transforms/1381a975659e75d1d09bbaa7b23926d6/transformed/lifecycle-viewmodel-2.6.2/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-process:2.6.2] /home/openclaw/.gradle/caches/8.11.1/transforms/2d279f9f3d90e2aabacb1fbc485e6d90/transformed/jetified-lifecycle-process-2.6.2/AndroidManifest.xml:17:1-35:12
+MERGED from [androidx.lifecycle:lifecycle-livedata-core:2.6.2] /home/openclaw/.gradle/caches/8.11.1/transforms/8ec5f98660d2a76e75afac9b73beb57c/transformed/lifecycle-livedata-core-2.6.2/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-runtime:2.6.2] /home/openclaw/.gradle/caches/8.11.1/transforms/daa8dfbb109520c5fdb995a7bbdfd8c3/transformed/lifecycle-runtime-2.6.2/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-savedstate:2.6.2] /home/openclaw/.gradle/caches/8.11.1/transforms/3879f920d23b26a62f5c5f06f5d72ad8/transformed/jetified-lifecycle-viewmodel-savedstate-2.6.2/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.core:core-ktx:1.13.1] /home/openclaw/.gradle/caches/8.11.1/transforms/fc741a99d151ccddb2e44177c854a48e/transformed/jetified-core-ktx-1.13.1/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.annotation:annotation-experimental:1.4.0] /home/openclaw/.gradle/caches/8.11.1/transforms/7a17ab2a2b5044bd32bb4d5dbd851eec/transformed/jetified-annotation-experimental-1.4.0/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.cursoradapter:cursoradapter:1.0.0] /home/openclaw/.gradle/caches/8.11.1/transforms/d95ba4e9388e07f81d7cff7db5b2c3d0/transformed/cursoradapter-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.profileinstaller:profileinstaller:1.3.1] /home/openclaw/.gradle/caches/8.11.1/transforms/7fc9ef8cf0843405001fc19d4d5bcdae/transformed/jetified-profileinstaller-1.3.1/AndroidManifest.xml:17:1-55:12
+MERGED from [androidx.cardview:cardview:1.0.0] /home/openclaw/.gradle/caches/8.11.1/transforms/9e4090f0a59a520bb258175b225ecfc1/transformed/cardview-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.interpolator:interpolator:1.0.0] /home/openclaw/.gradle/caches/8.11.1/transforms/0cc0edcd47191f3409366fc31302b183/transformed/interpolator-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] /home/openclaw/.gradle/caches/8.11.1/transforms/d2a6325d94d1f47ccb69becd7ebec9a8/transformed/versionedparcelable-1.1.1/AndroidManifest.xml:17:1-27:12
+MERGED from [androidx.startup:startup-runtime:1.1.1] /home/openclaw/.gradle/caches/8.11.1/transforms/6c14e8a4ebc141dcd016ef5383d3070f/transformed/jetified-startup-runtime-1.1.1/AndroidManifest.xml:17:1-33:12
+MERGED from [androidx.tracing:tracing:1.0.0] /home/openclaw/.gradle/caches/8.11.1/transforms/e4b0a2cad2d661e7b3642031eabc6367/transformed/jetified-tracing-1.0.0/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.arch.core:core-runtime:2.2.0] /home/openclaw/.gradle/caches/8.11.1/transforms/74360bcda1b3a125af83e9c9d0b327c8/transformed/core-runtime-2.2.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.documentfile:documentfile:1.0.0] /home/openclaw/.gradle/caches/8.11.1/transforms/b11de7a301b72ebad6f6de2b92ccf21a/transformed/documentfile-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.localbroadcastmanager:localbroadcastmanager:1.0.0] /home/openclaw/.gradle/caches/8.11.1/transforms/b3c63e236732b4b5d2ff1d1cd121eb9b/transformed/localbroadcastmanager-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.print:print:1.0.0] /home/openclaw/.gradle/caches/8.11.1/transforms/c2c4aaf67ece88a640c0cfc5cc33bfc9/transformed/print-1.0.0/AndroidManifest.xml:17:1-22:12
+	package
+		ADDED from /home/openclaw/.openclaw/workspace/projects/beat-pulse/app/src/main/AndroidManifest.xml:2:11-48
+		INJECTED from /home/openclaw/.openclaw/workspace/projects/beat-pulse/app/src/main/AndroidManifest.xml
+	android:versionName
+		INJECTED from /home/openclaw/.openclaw/workspace/projects/beat-pulse/app/src/main/AndroidManifest.xml
+	android:versionCode
+		INJECTED from /home/openclaw/.openclaw/workspace/projects/beat-pulse/app/src/main/AndroidManifest.xml
+	xmlns:android
+		ADDED from /home/openclaw/.openclaw/workspace/projects/beat-pulse/app/src/main/AndroidManifest.xml:3:5-63
+application
+ADDED from /home/openclaw/.openclaw/workspace/projects/beat-pulse/app/src/main/AndroidManifest.xml:5:5-18:19
+INJECTED from /home/openclaw/.openclaw/workspace/projects/beat-pulse/app/src/main/AndroidManifest.xml:5:5-18:19
+MERGED from [com.google.android.material:material:1.12.0] /home/openclaw/.gradle/caches/8.11.1/transforms/0b6f74667597191830fd76e239447e61/transformed/material-1.12.0/AndroidManifest.xml:22:5-20
+MERGED from [com.google.android.material:material:1.12.0] /home/openclaw/.gradle/caches/8.11.1/transforms/0b6f74667597191830fd76e239447e61/transformed/material-1.12.0/AndroidManifest.xml:22:5-20
+MERGED from [androidx.constraintlayout:constraintlayout:2.0.1] /home/openclaw/.gradle/caches/8.11.1/transforms/3dc108ab605c05f23cf15742b94789e1/transformed/constraintlayout-2.0.1/AndroidManifest.xml:9:5-20
+MERGED from [androidx.constraintlayout:constraintlayout:2.0.1] /home/openclaw/.gradle/caches/8.11.1/transforms/3dc108ab605c05f23cf15742b94789e1/transformed/constraintlayout-2.0.1/AndroidManifest.xml:9:5-20
+MERGED from [androidx.emoji2:emoji2:1.3.0] /home/openclaw/.gradle/caches/8.11.1/transforms/45509043f7e10e5b1e5e3fda59cbf751/transformed/jetified-emoji2-1.3.0/AndroidManifest.xml:23:5-33:19
+MERGED from [androidx.emoji2:emoji2:1.3.0] /home/openclaw/.gradle/caches/8.11.1/transforms/45509043f7e10e5b1e5e3fda59cbf751/transformed/jetified-emoji2-1.3.0/AndroidManifest.xml:23:5-33:19
+MERGED from [androidx.core:core:1.13.1] /home/openclaw/.gradle/caches/8.11.1/transforms/9c30f66167a747882c7f027cc0140dc8/transformed/core-1.13.1/AndroidManifest.xml:28:5-89
+MERGED from [androidx.core:core:1.13.1] /home/openclaw/.gradle/caches/8.11.1/transforms/9c30f66167a747882c7f027cc0140dc8/transformed/core-1.13.1/AndroidManifest.xml:28:5-89
+MERGED from [androidx.lifecycle:lifecycle-process:2.6.2] /home/openclaw/.gradle/caches/8.11.1/transforms/2d279f9f3d90e2aabacb1fbc485e6d90/transformed/jetified-lifecycle-process-2.6.2/AndroidManifest.xml:23:5-33:19
+MERGED from [androidx.lifecycle:lifecycle-process:2.6.2] /home/openclaw/.gradle/caches/8.11.1/transforms/2d279f9f3d90e2aabacb1fbc485e6d90/transformed/jetified-lifecycle-process-2.6.2/AndroidManifest.xml:23:5-33:19
+MERGED from [androidx.profileinstaller:profileinstaller:1.3.1] /home/openclaw/.gradle/caches/8.11.1/transforms/7fc9ef8cf0843405001fc19d4d5bcdae/transformed/jetified-profileinstaller-1.3.1/AndroidManifest.xml:23:5-53:19
+MERGED from [androidx.profileinstaller:profileinstaller:1.3.1] /home/openclaw/.gradle/caches/8.11.1/transforms/7fc9ef8cf0843405001fc19d4d5bcdae/transformed/jetified-profileinstaller-1.3.1/AndroidManifest.xml:23:5-53:19
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] /home/openclaw/.gradle/caches/8.11.1/transforms/d2a6325d94d1f47ccb69becd7ebec9a8/transformed/versionedparcelable-1.1.1/AndroidManifest.xml:24:5-25:19
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] /home/openclaw/.gradle/caches/8.11.1/transforms/d2a6325d94d1f47ccb69becd7ebec9a8/transformed/versionedparcelable-1.1.1/AndroidManifest.xml:24:5-25:19
+MERGED from [androidx.startup:startup-runtime:1.1.1] /home/openclaw/.gradle/caches/8.11.1/transforms/6c14e8a4ebc141dcd016ef5383d3070f/transformed/jetified-startup-runtime-1.1.1/AndroidManifest.xml:25:5-31:19
+MERGED from [androidx.startup:startup-runtime:1.1.1] /home/openclaw/.gradle/caches/8.11.1/transforms/6c14e8a4ebc141dcd016ef5383d3070f/transformed/jetified-startup-runtime-1.1.1/AndroidManifest.xml:25:5-31:19
+	android:extractNativeLibs
+		INJECTED from /home/openclaw/.openclaw/workspace/projects/beat-pulse/app/src/main/AndroidManifest.xml
+	android:appComponentFactory
+		ADDED from [androidx.core:core:1.13.1] /home/openclaw/.gradle/caches/8.11.1/transforms/9c30f66167a747882c7f027cc0140dc8/transformed/core-1.13.1/AndroidManifest.xml:28:18-86
+	android:supportsRtl
+		ADDED from /home/openclaw/.openclaw/workspace/projects/beat-pulse/app/src/main/AndroidManifest.xml:7:9-35
+	android:label
+		ADDED from /home/openclaw/.openclaw/workspace/projects/beat-pulse/app/src/main/AndroidManifest.xml:8:9-41
+	android:allowBackup
+		ADDED from /home/openclaw/.openclaw/workspace/projects/beat-pulse/app/src/main/AndroidManifest.xml:6:9-35
+activity#com.iamconanpeter.beatpulse.MainActivity
+ADDED from /home/openclaw/.openclaw/workspace/projects/beat-pulse/app/src/main/AndroidManifest.xml:9:9-17:20
+	android:exported
+		ADDED from /home/openclaw/.openclaw/workspace/projects/beat-pulse/app/src/main/AndroidManifest.xml:11:13-36
+	android:theme
+		ADDED from /home/openclaw/.openclaw/workspace/projects/beat-pulse/app/src/main/AndroidManifest.xml:12:13-69
+	android:name
+		ADDED from /home/openclaw/.openclaw/workspace/projects/beat-pulse/app/src/main/AndroidManifest.xml:10:13-41
+intent-filter#action:name:android.intent.action.MAIN+category:name:android.intent.category.LAUNCHER
+ADDED from /home/openclaw/.openclaw/workspace/projects/beat-pulse/app/src/main/AndroidManifest.xml:13:13-16:29
+action#android.intent.action.MAIN
+ADDED from /home/openclaw/.openclaw/workspace/projects/beat-pulse/app/src/main/AndroidManifest.xml:14:17-69
+	android:name
+		ADDED from /home/openclaw/.openclaw/workspace/projects/beat-pulse/app/src/main/AndroidManifest.xml:14:25-66
+category#android.intent.category.LAUNCHER
+ADDED from /home/openclaw/.openclaw/workspace/projects/beat-pulse/app/src/main/AndroidManifest.xml:15:17-77
+	android:name
+		ADDED from /home/openclaw/.openclaw/workspace/projects/beat-pulse/app/src/main/AndroidManifest.xml:15:27-74
+uses-sdk
+INJECTED from /home/openclaw/.openclaw/workspace/projects/beat-pulse/app/src/main/AndroidManifest.xml reason: use-sdk injection requested
+INJECTED from /home/openclaw/.openclaw/workspace/projects/beat-pulse/app/src/main/AndroidManifest.xml
+INJECTED from /home/openclaw/.openclaw/workspace/projects/beat-pulse/app/src/main/AndroidManifest.xml
+MERGED from [com.google.android.material:material:1.12.0] /home/openclaw/.gradle/caches/8.11.1/transforms/0b6f74667597191830fd76e239447e61/transformed/material-1.12.0/AndroidManifest.xml:20:5-44
+MERGED from [com.google.android.material:material:1.12.0] /home/openclaw/.gradle/caches/8.11.1/transforms/0b6f74667597191830fd76e239447e61/transformed/material-1.12.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.appcompat:appcompat-resources:1.7.0] /home/openclaw/.gradle/caches/8.11.1/transforms/d76c88dad22d5fa1f1e96aa7a594677d/transformed/jetified-appcompat-resources-1.7.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.appcompat:appcompat-resources:1.7.0] /home/openclaw/.gradle/caches/8.11.1/transforms/d76c88dad22d5fa1f1e96aa7a594677d/transformed/jetified-appcompat-resources-1.7.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.constraintlayout:constraintlayout:2.0.1] /home/openclaw/.gradle/caches/8.11.1/transforms/3dc108ab605c05f23cf15742b94789e1/transformed/constraintlayout-2.0.1/AndroidManifest.xml:5:5-7:41
+MERGED from [androidx.constraintlayout:constraintlayout:2.0.1] /home/openclaw/.gradle/caches/8.11.1/transforms/3dc108ab605c05f23cf15742b94789e1/transformed/constraintlayout-2.0.1/AndroidManifest.xml:5:5-7:41
+MERGED from [androidx.appcompat:appcompat:1.7.0] /home/openclaw/.gradle/caches/8.11.1/transforms/bebd01c49bbb92ebbc61c14d47d485c5/transformed/appcompat-1.7.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.appcompat:appcompat:1.7.0] /home/openclaw/.gradle/caches/8.11.1/transforms/bebd01c49bbb92ebbc61c14d47d485c5/transformed/appcompat-1.7.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.emoji2:emoji2-views-helper:1.3.0] /home/openclaw/.gradle/caches/8.11.1/transforms/6675c552f0cd850c5e020f115bdfc794/transformed/jetified-emoji2-views-helper-1.3.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.emoji2:emoji2-views-helper:1.3.0] /home/openclaw/.gradle/caches/8.11.1/transforms/6675c552f0cd850c5e020f115bdfc794/transformed/jetified-emoji2-views-helper-1.3.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.emoji2:emoji2:1.3.0] /home/openclaw/.gradle/caches/8.11.1/transforms/45509043f7e10e5b1e5e3fda59cbf751/transformed/jetified-emoji2-1.3.0/AndroidManifest.xml:21:5-44
+MERGED from [androidx.emoji2:emoji2:1.3.0] /home/openclaw/.gradle/caches/8.11.1/transforms/45509043f7e10e5b1e5e3fda59cbf751/transformed/jetified-emoji2-1.3.0/AndroidManifest.xml:21:5-44
+MERGED from [androidx.viewpager2:viewpager2:1.0.0] /home/openclaw/.gradle/caches/8.11.1/transforms/ec6ddfdcc90a511fe03c644216d86ceb/transformed/jetified-viewpager2-1.0.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.viewpager2:viewpager2:1.0.0] /home/openclaw/.gradle/caches/8.11.1/transforms/ec6ddfdcc90a511fe03c644216d86ceb/transformed/jetified-viewpager2-1.0.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.fragment:fragment:1.5.4] /home/openclaw/.gradle/caches/8.11.1/transforms/d3e0be0e817ea71de668b1550b6def3b/transformed/fragment-1.5.4/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.fragment:fragment:1.5.4] /home/openclaw/.gradle/caches/8.11.1/transforms/d3e0be0e817ea71de668b1550b6def3b/transformed/fragment-1.5.4/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.activity:activity:1.8.0] /home/openclaw/.gradle/caches/8.11.1/transforms/5c50035b1719b055dbf0a066056353eb/transformed/jetified-activity-1.8.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.activity:activity:1.8.0] /home/openclaw/.gradle/caches/8.11.1/transforms/5c50035b1719b055dbf0a066056353eb/transformed/jetified-activity-1.8.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.drawerlayout:drawerlayout:1.1.1] /home/openclaw/.gradle/caches/8.11.1/transforms/c5d224f615fbe1483e7d050acaee7fdf/transformed/drawerlayout-1.1.1/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.drawerlayout:drawerlayout:1.1.1] /home/openclaw/.gradle/caches/8.11.1/transforms/c5d224f615fbe1483e7d050acaee7fdf/transformed/drawerlayout-1.1.1/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.coordinatorlayout:coordinatorlayout:1.1.0] /home/openclaw/.gradle/caches/8.11.1/transforms/a76dc45d791b3ce2c746e179243fbea9/transformed/coordinatorlayout-1.1.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.coordinatorlayout:coordinatorlayout:1.1.0] /home/openclaw/.gradle/caches/8.11.1/transforms/a76dc45d791b3ce2c746e179243fbea9/transformed/coordinatorlayout-1.1.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.transition:transition:1.5.0] /home/openclaw/.gradle/caches/8.11.1/transforms/c22b16b529020a47558cf82ac6b8a03a/transformed/transition-1.5.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.transition:transition:1.5.0] /home/openclaw/.gradle/caches/8.11.1/transforms/c22b16b529020a47558cf82ac6b8a03a/transformed/transition-1.5.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.dynamicanimation:dynamicanimation:1.0.0] /home/openclaw/.gradle/caches/8.11.1/transforms/d0655cf5b641ffea64f6318ce5e63692/transformed/dynamicanimation-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.dynamicanimation:dynamicanimation:1.0.0] /home/openclaw/.gradle/caches/8.11.1/transforms/d0655cf5b641ffea64f6318ce5e63692/transformed/dynamicanimation-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.vectordrawable:vectordrawable-animated:1.1.0] /home/openclaw/.gradle/caches/8.11.1/transforms/5c5208b5315158369b5ad5097a1e4e05/transformed/vectordrawable-animated-1.1.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.vectordrawable:vectordrawable-animated:1.1.0] /home/openclaw/.gradle/caches/8.11.1/transforms/5c5208b5315158369b5ad5097a1e4e05/transformed/vectordrawable-animated-1.1.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.vectordrawable:vectordrawable:1.1.0] /home/openclaw/.gradle/caches/8.11.1/transforms/29500c3ca9ddac1240fd7375d6857c33/transformed/vectordrawable-1.1.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.vectordrawable:vectordrawable:1.1.0] /home/openclaw/.gradle/caches/8.11.1/transforms/29500c3ca9ddac1240fd7375d6857c33/transformed/vectordrawable-1.1.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.legacy:legacy-support-core-utils:1.0.0] /home/openclaw/.gradle/caches/8.11.1/transforms/871d86e25f3a2c9292134298b16e9ea1/transformed/legacy-support-core-utils-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.legacy:legacy-support-core-utils:1.0.0] /home/openclaw/.gradle/caches/8.11.1/transforms/871d86e25f3a2c9292134298b16e9ea1/transformed/legacy-support-core-utils-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.loader:loader:1.0.0] /home/openclaw/.gradle/caches/8.11.1/transforms/eb8c72ba9f3cca2e4795c1749f2b09ad/transformed/loader-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.loader:loader:1.0.0] /home/openclaw/.gradle/caches/8.11.1/transforms/eb8c72ba9f3cca2e4795c1749f2b09ad/transformed/loader-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.viewpager:viewpager:1.0.0] /home/openclaw/.gradle/caches/8.11.1/transforms/abea2532bb77048fc5220cc7fa174409/transformed/viewpager-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.viewpager:viewpager:1.0.0] /home/openclaw/.gradle/caches/8.11.1/transforms/abea2532bb77048fc5220cc7fa174409/transformed/viewpager-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.recyclerview:recyclerview:1.1.0] /home/openclaw/.gradle/caches/8.11.1/transforms/bff308075f640354cea4cb99f7cfb3ef/transformed/recyclerview-1.1.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.recyclerview:recyclerview:1.1.0] /home/openclaw/.gradle/caches/8.11.1/transforms/bff308075f640354cea4cb99f7cfb3ef/transformed/recyclerview-1.1.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.customview:customview:1.1.0] /home/openclaw/.gradle/caches/8.11.1/transforms/a61eca284d18f799e484d2daa1f6b13e/transformed/customview-1.1.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.customview:customview:1.1.0] /home/openclaw/.gradle/caches/8.11.1/transforms/a61eca284d18f799e484d2daa1f6b13e/transformed/customview-1.1.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.core:core:1.13.1] /home/openclaw/.gradle/caches/8.11.1/transforms/9c30f66167a747882c7f027cc0140dc8/transformed/core-1.13.1/AndroidManifest.xml:20:5-44
+MERGED from [androidx.core:core:1.13.1] /home/openclaw/.gradle/caches/8.11.1/transforms/9c30f66167a747882c7f027cc0140dc8/transformed/core-1.13.1/AndroidManifest.xml:20:5-44
+MERGED from [androidx.savedstate:savedstate:1.2.1] /home/openclaw/.gradle/caches/8.11.1/transforms/a50c71fb0f468abf374b034d65fa0d00/transformed/jetified-savedstate-1.2.1/AndroidManifest.xml:20:5-44
+MERGED from [androidx.savedstate:savedstate:1.2.1] /home/openclaw/.gradle/caches/8.11.1/transforms/a50c71fb0f468abf374b034d65fa0d00/transformed/jetified-savedstate-1.2.1/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata:2.6.2] /home/openclaw/.gradle/caches/8.11.1/transforms/8b357cbe8c8548af6fc8e1b2515cc93f/transformed/lifecycle-livedata-2.6.2/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata:2.6.2] /home/openclaw/.gradle/caches/8.11.1/transforms/8b357cbe8c8548af6fc8e1b2515cc93f/transformed/lifecycle-livedata-2.6.2/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel:2.6.2] /home/openclaw/.gradle/caches/8.11.1/transforms/1381a975659e75d1d09bbaa7b23926d6/transformed/lifecycle-viewmodel-2.6.2/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel:2.6.2] /home/openclaw/.gradle/caches/8.11.1/transforms/1381a975659e75d1d09bbaa7b23926d6/transformed/lifecycle-viewmodel-2.6.2/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-process:2.6.2] /home/openclaw/.gradle/caches/8.11.1/transforms/2d279f9f3d90e2aabacb1fbc485e6d90/transformed/jetified-lifecycle-process-2.6.2/AndroidManifest.xml:21:5-44
+MERGED from [androidx.lifecycle:lifecycle-process:2.6.2] /home/openclaw/.gradle/caches/8.11.1/transforms/2d279f9f3d90e2aabacb1fbc485e6d90/transformed/jetified-lifecycle-process-2.6.2/AndroidManifest.xml:21:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata-core:2.6.2] /home/openclaw/.gradle/caches/8.11.1/transforms/8ec5f98660d2a76e75afac9b73beb57c/transformed/lifecycle-livedata-core-2.6.2/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata-core:2.6.2] /home/openclaw/.gradle/caches/8.11.1/transforms/8ec5f98660d2a76e75afac9b73beb57c/transformed/lifecycle-livedata-core-2.6.2/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime:2.6.2] /home/openclaw/.gradle/caches/8.11.1/transforms/daa8dfbb109520c5fdb995a7bbdfd8c3/transformed/lifecycle-runtime-2.6.2/AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime:2.6.2] /home/openclaw/.gradle/caches/8.11.1/transforms/daa8dfbb109520c5fdb995a7bbdfd8c3/transformed/lifecycle-runtime-2.6.2/AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-savedstate:2.6.2] /home/openclaw/.gradle/caches/8.11.1/transforms/3879f920d23b26a62f5c5f06f5d72ad8/transformed/jetified-lifecycle-viewmodel-savedstate-2.6.2/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-savedstate:2.6.2] /home/openclaw/.gradle/caches/8.11.1/transforms/3879f920d23b26a62f5c5f06f5d72ad8/transformed/jetified-lifecycle-viewmodel-savedstate-2.6.2/AndroidManifest.xml:20:5-44
+MERGED from [androidx.core:core-ktx:1.13.1] /home/openclaw/.gradle/caches/8.11.1/transforms/fc741a99d151ccddb2e44177c854a48e/transformed/jetified-core-ktx-1.13.1/AndroidManifest.xml:5:5-44
+MERGED from [androidx.core:core-ktx:1.13.1] /home/openclaw/.gradle/caches/8.11.1/transforms/fc741a99d151ccddb2e44177c854a48e/transformed/jetified-core-ktx-1.13.1/AndroidManifest.xml:5:5-44
+MERGED from [androidx.annotation:annotation-experimental:1.4.0] /home/openclaw/.gradle/caches/8.11.1/transforms/7a17ab2a2b5044bd32bb4d5dbd851eec/transformed/jetified-annotation-experimental-1.4.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.annotation:annotation-experimental:1.4.0] /home/openclaw/.gradle/caches/8.11.1/transforms/7a17ab2a2b5044bd32bb4d5dbd851eec/transformed/jetified-annotation-experimental-1.4.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.cursoradapter:cursoradapter:1.0.0] /home/openclaw/.gradle/caches/8.11.1/transforms/d95ba4e9388e07f81d7cff7db5b2c3d0/transformed/cursoradapter-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.cursoradapter:cursoradapter:1.0.0] /home/openclaw/.gradle/caches/8.11.1/transforms/d95ba4e9388e07f81d7cff7db5b2c3d0/transformed/cursoradapter-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.profileinstaller:profileinstaller:1.3.1] /home/openclaw/.gradle/caches/8.11.1/transforms/7fc9ef8cf0843405001fc19d4d5bcdae/transformed/jetified-profileinstaller-1.3.1/AndroidManifest.xml:21:5-44
+MERGED from [androidx.profileinstaller:profileinstaller:1.3.1] /home/openclaw/.gradle/caches/8.11.1/transforms/7fc9ef8cf0843405001fc19d4d5bcdae/transformed/jetified-profileinstaller-1.3.1/AndroidManifest.xml:21:5-44
+MERGED from [androidx.cardview:cardview:1.0.0] /home/openclaw/.gradle/caches/8.11.1/transforms/9e4090f0a59a520bb258175b225ecfc1/transformed/cardview-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.cardview:cardview:1.0.0] /home/openclaw/.gradle/caches/8.11.1/transforms/9e4090f0a59a520bb258175b225ecfc1/transformed/cardview-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.interpolator:interpolator:1.0.0] /home/openclaw/.gradle/caches/8.11.1/transforms/0cc0edcd47191f3409366fc31302b183/transformed/interpolator-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.interpolator:interpolator:1.0.0] /home/openclaw/.gradle/caches/8.11.1/transforms/0cc0edcd47191f3409366fc31302b183/transformed/interpolator-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] /home/openclaw/.gradle/caches/8.11.1/transforms/d2a6325d94d1f47ccb69becd7ebec9a8/transformed/versionedparcelable-1.1.1/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] /home/openclaw/.gradle/caches/8.11.1/transforms/d2a6325d94d1f47ccb69becd7ebec9a8/transformed/versionedparcelable-1.1.1/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.startup:startup-runtime:1.1.1] /home/openclaw/.gradle/caches/8.11.1/transforms/6c14e8a4ebc141dcd016ef5383d3070f/transformed/jetified-startup-runtime-1.1.1/AndroidManifest.xml:21:5-23:41
+MERGED from [androidx.startup:startup-runtime:1.1.1] /home/openclaw/.gradle/caches/8.11.1/transforms/6c14e8a4ebc141dcd016ef5383d3070f/transformed/jetified-startup-runtime-1.1.1/AndroidManifest.xml:21:5-23:41
+MERGED from [androidx.tracing:tracing:1.0.0] /home/openclaw/.gradle/caches/8.11.1/transforms/e4b0a2cad2d661e7b3642031eabc6367/transformed/jetified-tracing-1.0.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.tracing:tracing:1.0.0] /home/openclaw/.gradle/caches/8.11.1/transforms/e4b0a2cad2d661e7b3642031eabc6367/transformed/jetified-tracing-1.0.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.arch.core:core-runtime:2.2.0] /home/openclaw/.gradle/caches/8.11.1/transforms/74360bcda1b3a125af83e9c9d0b327c8/transformed/core-runtime-2.2.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.arch.core:core-runtime:2.2.0] /home/openclaw/.gradle/caches/8.11.1/transforms/74360bcda1b3a125af83e9c9d0b327c8/transformed/core-runtime-2.2.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.documentfile:documentfile:1.0.0] /home/openclaw/.gradle/caches/8.11.1/transforms/b11de7a301b72ebad6f6de2b92ccf21a/transformed/documentfile-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.documentfile:documentfile:1.0.0] /home/openclaw/.gradle/caches/8.11.1/transforms/b11de7a301b72ebad6f6de2b92ccf21a/transformed/documentfile-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.localbroadcastmanager:localbroadcastmanager:1.0.0] /home/openclaw/.gradle/caches/8.11.1/transforms/b3c63e236732b4b5d2ff1d1cd121eb9b/transformed/localbroadcastmanager-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.localbroadcastmanager:localbroadcastmanager:1.0.0] /home/openclaw/.gradle/caches/8.11.1/transforms/b3c63e236732b4b5d2ff1d1cd121eb9b/transformed/localbroadcastmanager-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.print:print:1.0.0] /home/openclaw/.gradle/caches/8.11.1/transforms/c2c4aaf67ece88a640c0cfc5cc33bfc9/transformed/print-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.print:print:1.0.0] /home/openclaw/.gradle/caches/8.11.1/transforms/c2c4aaf67ece88a640c0cfc5cc33bfc9/transformed/print-1.0.0/AndroidManifest.xml:20:5-44
+	android:targetSdkVersion
+		INJECTED from /home/openclaw/.openclaw/workspace/projects/beat-pulse/app/src/main/AndroidManifest.xml
+	android:minSdkVersion
+		INJECTED from /home/openclaw/.openclaw/workspace/projects/beat-pulse/app/src/main/AndroidManifest.xml
+provider#androidx.startup.InitializationProvider
+ADDED from [androidx.emoji2:emoji2:1.3.0] /home/openclaw/.gradle/caches/8.11.1/transforms/45509043f7e10e5b1e5e3fda59cbf751/transformed/jetified-emoji2-1.3.0/AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.lifecycle:lifecycle-process:2.6.2] /home/openclaw/.gradle/caches/8.11.1/transforms/2d279f9f3d90e2aabacb1fbc485e6d90/transformed/jetified-lifecycle-process-2.6.2/AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.lifecycle:lifecycle-process:2.6.2] /home/openclaw/.gradle/caches/8.11.1/transforms/2d279f9f3d90e2aabacb1fbc485e6d90/transformed/jetified-lifecycle-process-2.6.2/AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.profileinstaller:profileinstaller:1.3.1] /home/openclaw/.gradle/caches/8.11.1/transforms/7fc9ef8cf0843405001fc19d4d5bcdae/transformed/jetified-profileinstaller-1.3.1/AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.profileinstaller:profileinstaller:1.3.1] /home/openclaw/.gradle/caches/8.11.1/transforms/7fc9ef8cf0843405001fc19d4d5bcdae/transformed/jetified-profileinstaller-1.3.1/AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.startup:startup-runtime:1.1.1] /home/openclaw/.gradle/caches/8.11.1/transforms/6c14e8a4ebc141dcd016ef5383d3070f/transformed/jetified-startup-runtime-1.1.1/AndroidManifest.xml:26:9-30:34
+MERGED from [androidx.startup:startup-runtime:1.1.1] /home/openclaw/.gradle/caches/8.11.1/transforms/6c14e8a4ebc141dcd016ef5383d3070f/transformed/jetified-startup-runtime-1.1.1/AndroidManifest.xml:26:9-30:34
+	tools:node
+		ADDED from [androidx.emoji2:emoji2:1.3.0] /home/openclaw/.gradle/caches/8.11.1/transforms/45509043f7e10e5b1e5e3fda59cbf751/transformed/jetified-emoji2-1.3.0/AndroidManifest.xml:28:13-31
+	android:authorities
+		ADDED from [androidx.emoji2:emoji2:1.3.0] /home/openclaw/.gradle/caches/8.11.1/transforms/45509043f7e10e5b1e5e3fda59cbf751/transformed/jetified-emoji2-1.3.0/AndroidManifest.xml:26:13-68
+	android:exported
+		ADDED from [androidx.emoji2:emoji2:1.3.0] /home/openclaw/.gradle/caches/8.11.1/transforms/45509043f7e10e5b1e5e3fda59cbf751/transformed/jetified-emoji2-1.3.0/AndroidManifest.xml:27:13-37
+	android:name
+		ADDED from [androidx.emoji2:emoji2:1.3.0] /home/openclaw/.gradle/caches/8.11.1/transforms/45509043f7e10e5b1e5e3fda59cbf751/transformed/jetified-emoji2-1.3.0/AndroidManifest.xml:25:13-67
+meta-data#androidx.emoji2.text.EmojiCompatInitializer
+ADDED from [androidx.emoji2:emoji2:1.3.0] /home/openclaw/.gradle/caches/8.11.1/transforms/45509043f7e10e5b1e5e3fda59cbf751/transformed/jetified-emoji2-1.3.0/AndroidManifest.xml:29:13-31:52
+	android:value
+		ADDED from [androidx.emoji2:emoji2:1.3.0] /home/openclaw/.gradle/caches/8.11.1/transforms/45509043f7e10e5b1e5e3fda59cbf751/transformed/jetified-emoji2-1.3.0/AndroidManifest.xml:31:17-49
+	android:name
+		ADDED from [androidx.emoji2:emoji2:1.3.0] /home/openclaw/.gradle/caches/8.11.1/transforms/45509043f7e10e5b1e5e3fda59cbf751/transformed/jetified-emoji2-1.3.0/AndroidManifest.xml:30:17-75
+permission#${applicationId}.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+ADDED from [androidx.core:core:1.13.1] /home/openclaw/.gradle/caches/8.11.1/transforms/9c30f66167a747882c7f027cc0140dc8/transformed/core-1.13.1/AndroidManifest.xml:22:5-24:47
+	android:protectionLevel
+		ADDED from [androidx.core:core:1.13.1] /home/openclaw/.gradle/caches/8.11.1/transforms/9c30f66167a747882c7f027cc0140dc8/transformed/core-1.13.1/AndroidManifest.xml:24:9-44
+	android:name
+		ADDED from [androidx.core:core:1.13.1] /home/openclaw/.gradle/caches/8.11.1/transforms/9c30f66167a747882c7f027cc0140dc8/transformed/core-1.13.1/AndroidManifest.xml:23:9-81
+permission#com.iamconanpeter.beatpulse.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+ADDED from [androidx.core:core:1.13.1] /home/openclaw/.gradle/caches/8.11.1/transforms/9c30f66167a747882c7f027cc0140dc8/transformed/core-1.13.1/AndroidManifest.xml:22:5-24:47
+	android:protectionLevel
+		ADDED from [androidx.core:core:1.13.1] /home/openclaw/.gradle/caches/8.11.1/transforms/9c30f66167a747882c7f027cc0140dc8/transformed/core-1.13.1/AndroidManifest.xml:24:9-44
+	android:name
+		ADDED from [androidx.core:core:1.13.1] /home/openclaw/.gradle/caches/8.11.1/transforms/9c30f66167a747882c7f027cc0140dc8/transformed/core-1.13.1/AndroidManifest.xml:23:9-81
+uses-permission#${applicationId}.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+ADDED from [androidx.core:core:1.13.1] /home/openclaw/.gradle/caches/8.11.1/transforms/9c30f66167a747882c7f027cc0140dc8/transformed/core-1.13.1/AndroidManifest.xml:26:5-97
+	android:name
+		ADDED from [androidx.core:core:1.13.1] /home/openclaw/.gradle/caches/8.11.1/transforms/9c30f66167a747882c7f027cc0140dc8/transformed/core-1.13.1/AndroidManifest.xml:26:22-94
+uses-permission#com.iamconanpeter.beatpulse.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+ADDED from [androidx.core:core:1.13.1] /home/openclaw/.gradle/caches/8.11.1/transforms/9c30f66167a747882c7f027cc0140dc8/transformed/core-1.13.1/AndroidManifest.xml:26:5-97
+	android:name
+		ADDED from [androidx.core:core:1.13.1] /home/openclaw/.gradle/caches/8.11.1/transforms/9c30f66167a747882c7f027cc0140dc8/transformed/core-1.13.1/AndroidManifest.xml:26:22-94
+meta-data#androidx.lifecycle.ProcessLifecycleInitializer
+ADDED from [androidx.lifecycle:lifecycle-process:2.6.2] /home/openclaw/.gradle/caches/8.11.1/transforms/2d279f9f3d90e2aabacb1fbc485e6d90/transformed/jetified-lifecycle-process-2.6.2/AndroidManifest.xml:29:13-31:52
+	android:value
+		ADDED from [androidx.lifecycle:lifecycle-process:2.6.2] /home/openclaw/.gradle/caches/8.11.1/transforms/2d279f9f3d90e2aabacb1fbc485e6d90/transformed/jetified-lifecycle-process-2.6.2/AndroidManifest.xml:31:17-49
+	android:name
+		ADDED from [androidx.lifecycle:lifecycle-process:2.6.2] /home/openclaw/.gradle/caches/8.11.1/transforms/2d279f9f3d90e2aabacb1fbc485e6d90/transformed/jetified-lifecycle-process-2.6.2/AndroidManifest.xml:30:17-78
+meta-data#androidx.profileinstaller.ProfileInstallerInitializer
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /home/openclaw/.gradle/caches/8.11.1/transforms/7fc9ef8cf0843405001fc19d4d5bcdae/transformed/jetified-profileinstaller-1.3.1/AndroidManifest.xml:29:13-31:52
+	android:value
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /home/openclaw/.gradle/caches/8.11.1/transforms/7fc9ef8cf0843405001fc19d4d5bcdae/transformed/jetified-profileinstaller-1.3.1/AndroidManifest.xml:31:17-49
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /home/openclaw/.gradle/caches/8.11.1/transforms/7fc9ef8cf0843405001fc19d4d5bcdae/transformed/jetified-profileinstaller-1.3.1/AndroidManifest.xml:30:17-85
+receiver#androidx.profileinstaller.ProfileInstallReceiver
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /home/openclaw/.gradle/caches/8.11.1/transforms/7fc9ef8cf0843405001fc19d4d5bcdae/transformed/jetified-profileinstaller-1.3.1/AndroidManifest.xml:34:9-52:20
+	android:enabled
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /home/openclaw/.gradle/caches/8.11.1/transforms/7fc9ef8cf0843405001fc19d4d5bcdae/transformed/jetified-profileinstaller-1.3.1/AndroidManifest.xml:37:13-35
+	android:exported
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /home/openclaw/.gradle/caches/8.11.1/transforms/7fc9ef8cf0843405001fc19d4d5bcdae/transformed/jetified-profileinstaller-1.3.1/AndroidManifest.xml:38:13-36
+	android:permission
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /home/openclaw/.gradle/caches/8.11.1/transforms/7fc9ef8cf0843405001fc19d4d5bcdae/transformed/jetified-profileinstaller-1.3.1/AndroidManifest.xml:39:13-57
+	android:directBootAware
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /home/openclaw/.gradle/caches/8.11.1/transforms/7fc9ef8cf0843405001fc19d4d5bcdae/transformed/jetified-profileinstaller-1.3.1/AndroidManifest.xml:36:13-44
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /home/openclaw/.gradle/caches/8.11.1/transforms/7fc9ef8cf0843405001fc19d4d5bcdae/transformed/jetified-profileinstaller-1.3.1/AndroidManifest.xml:35:13-76
+intent-filter#action:name:androidx.profileinstaller.action.INSTALL_PROFILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /home/openclaw/.gradle/caches/8.11.1/transforms/7fc9ef8cf0843405001fc19d4d5bcdae/transformed/jetified-profileinstaller-1.3.1/AndroidManifest.xml:40:13-42:29
+action#androidx.profileinstaller.action.INSTALL_PROFILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /home/openclaw/.gradle/caches/8.11.1/transforms/7fc9ef8cf0843405001fc19d4d5bcdae/transformed/jetified-profileinstaller-1.3.1/AndroidManifest.xml:41:17-91
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /home/openclaw/.gradle/caches/8.11.1/transforms/7fc9ef8cf0843405001fc19d4d5bcdae/transformed/jetified-profileinstaller-1.3.1/AndroidManifest.xml:41:25-88
+intent-filter#action:name:androidx.profileinstaller.action.SKIP_FILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /home/openclaw/.gradle/caches/8.11.1/transforms/7fc9ef8cf0843405001fc19d4d5bcdae/transformed/jetified-profileinstaller-1.3.1/AndroidManifest.xml:43:13-45:29
+action#androidx.profileinstaller.action.SKIP_FILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /home/openclaw/.gradle/caches/8.11.1/transforms/7fc9ef8cf0843405001fc19d4d5bcdae/transformed/jetified-profileinstaller-1.3.1/AndroidManifest.xml:44:17-85
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /home/openclaw/.gradle/caches/8.11.1/transforms/7fc9ef8cf0843405001fc19d4d5bcdae/transformed/jetified-profileinstaller-1.3.1/AndroidManifest.xml:44:25-82
+intent-filter#action:name:androidx.profileinstaller.action.SAVE_PROFILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /home/openclaw/.gradle/caches/8.11.1/transforms/7fc9ef8cf0843405001fc19d4d5bcdae/transformed/jetified-profileinstaller-1.3.1/AndroidManifest.xml:46:13-48:29
+action#androidx.profileinstaller.action.SAVE_PROFILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /home/openclaw/.gradle/caches/8.11.1/transforms/7fc9ef8cf0843405001fc19d4d5bcdae/transformed/jetified-profileinstaller-1.3.1/AndroidManifest.xml:47:17-88
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /home/openclaw/.gradle/caches/8.11.1/transforms/7fc9ef8cf0843405001fc19d4d5bcdae/transformed/jetified-profileinstaller-1.3.1/AndroidManifest.xml:47:25-85
+intent-filter#action:name:androidx.profileinstaller.action.BENCHMARK_OPERATION
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /home/openclaw/.gradle/caches/8.11.1/transforms/7fc9ef8cf0843405001fc19d4d5bcdae/transformed/jetified-profileinstaller-1.3.1/AndroidManifest.xml:49:13-51:29
+action#androidx.profileinstaller.action.BENCHMARK_OPERATION
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /home/openclaw/.gradle/caches/8.11.1/transforms/7fc9ef8cf0843405001fc19d4d5bcdae/transformed/jetified-profileinstaller-1.3.1/AndroidManifest.xml:50:17-95
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /home/openclaw/.gradle/caches/8.11.1/transforms/7fc9ef8cf0843405001fc19d4d5bcdae/transformed/jetified-profileinstaller-1.3.1/AndroidManifest.xml:50:25-92
